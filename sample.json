@@ -1,0 +1,19 @@
+{
+  "code": "ok",
+  "data": {
+    "items": [
+      {
+        "id": "01",
+        "title": "春季读书单",
+        "url": "https://example.org/a"
+      },
+      {
+        "id": "01",
+        "title": "重复项"
+      }
+    ]
+  },
+  "page": {
+    "has_more": false
+  }
+}
