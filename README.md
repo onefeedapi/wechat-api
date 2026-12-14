@@ -9,6 +9,8 @@ Build a reading list from one public account. 按文章 ID 去重，缺失 ID �
 Python 3.9+ · No key or installation required. All demo records are synthetic.
 
 ```sh
+git clone https://github.com/onefeedapi/wechat-api.git
+cd wechat-api
 python3 report.py
 python3 -m unittest
 ```
@@ -49,7 +51,7 @@ Use `python3 report.py --input private/page.json` to analyze a saved OneFeedAPI 
 Install the [Python SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Check [current pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api) first. Replace the example input with a public account ID.
 
 ```sh
-python3 -m pip install git+https://github.com/onefeedapi/onefeedapi-python.git@ab7b2e8
+python3 -m pip install onefeedapi
 python3 report.py --live "YOUR_PUBLIC_ACCOUNT_ID" --max-price 0.02
 ```
 
