@@ -58,3 +58,9 @@ python3 report.py --live "YOUR_PUBLIC_ACCOUNT_ID" --max-price 0.02
 仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
 
 Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+
+**[公众号文章去重](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=field_note)**
+
+同一篇文章可能在翻页时再次出现。先按文章 ID 查重，缺失时再用原文链接，避免误删标题相同的不同文章。
+
+Use the source link as a fallback identity when article IDs are missing.
