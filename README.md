@@ -8,6 +8,21 @@ Build a reading list from one public account. 按文章 ID 去重，缺失 ID �
 
 [中文接口说明](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api) · [API reference](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api)
 
+## [公众号历史文章转 RSS](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)
+
+填公众号原始 ID。用文章链接作为 RSS 的 guid，重名文章保留。每次生成的是本地快照，换一个运行名才会取新数据，示例不会自动发布或定时请求。 示例两页 4 条输入去重后输出 3 条。
+
+```sh
+cd examples/rss
+python3 runner.py --steps 1
+python3 runner.py
+python3 -m unittest -q
+```
+
+默认离线，结果在用户目录 .onefeedapi-examples/wechat-api-rss/demo。真实采集需自行设置 ONEFEED_API_KEY，复制 input.json 为 own.json 并替换 id。每页上限 $0.02，两页最多 $0.04。用相同命令续取，游标过期会停止。
+
+`python3 runner.py --live --run batch01 --input own.json --budget 0.04 --steps 2`
+
 ## 本地运行 · Offline demo
 
 Python 3.9+ · No key or installation required. All demo records are synthetic.

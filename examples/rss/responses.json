@@ -1,0 +1,68 @@
+[
+  {
+    "code": "ok",
+    "data": {
+      "items": [
+        {
+          "url": "https://mp.weixin.qq.com/s/sample1",
+          "title": "春季 & 新品",
+          "metrics": {
+            "likes": 1
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/sample2",
+          "title": "春季 & 新品",
+          "metrics": {
+            "likes": 2
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        }
+      ]
+    },
+    "page": {
+      "has_more": true,
+      "next_cursor": "sample-page-two"
+    },
+    "meta": {
+      "billing": {
+        "currency": "USD",
+        "amount": "0.02"
+      }
+    }
+  },
+  {
+    "code": "ok",
+    "data": {
+      "items": [
+        {
+          "url": "https://mp.weixin.qq.com/s/sample2",
+          "title": "春季 & 新品",
+          "metrics": {
+            "likes": 2
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/sample3",
+          "title": "试用报告",
+          "metrics": {
+            "likes": 3
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        }
+      ]
+    },
+    "page": {
+      "has_more": false,
+      "next_cursor": null
+    },
+    "meta": {
+      "billing": {
+        "currency": "USD",
+        "amount": "0.02"
+      }
+    }
+  }
+]

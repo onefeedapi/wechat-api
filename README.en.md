@@ -4,6 +4,21 @@
 
 Start with a publisher ID for a weekly reading list. The two records in the example share article ID 01, so the output has one entry. Leave its publication date unknown when the source omits it.
 
+## [WeChat Official Account RSS](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)
+
+Use the original account ID. Each article URL becomes an RSS guid, so two articles with the same headline survive. This creates a local snapshot. Start a new run to refresh it. Nothing is hosted or scheduled. Four sample records across two pages produce three rows.
+
+```sh
+cd examples/rss
+python3 runner.py --steps 1
+python3 runner.py
+python3 -m unittest -q
+```
+
+Offline by default. See ~/.onefeedapi-examples/wechat-api-rss/demo. To opt in, set ONEFEED_API_KEY and replace id in a copy of input.json named own.json. Cap per page $0.02. Repeat the same command to resume. Expired cursors stop the export.
+
+`python3 runner.py --live --run batch01 --input own.json --budget 0.04 --steps 2`
+
 ## Try the example and check the result
 
 Run from the repository root.
