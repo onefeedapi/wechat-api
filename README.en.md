@@ -2,6 +2,9 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+Merge dated exports with the [RSS tool](https://github.com/onefeedapi/wechat-feed-reader). When titles change, use this [revision check](https://github.com/onefeedapi/creator-desk/tree/main/wechat-reissue) to keep distinct URLs.
+
+
 Start with a publisher ID for a weekly reading list. The two records in the example share article ID 01, so the output has one entry. Leave its publication date unknown when the source omits it.
 
 ## [WeChat Official Account RSS](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)

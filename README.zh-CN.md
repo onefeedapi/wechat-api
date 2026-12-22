@@ -2,6 +2,9 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+把不同日期导出的清单交给 [RSS 工具](https://github.com/onefeedapi/wechat-feed-reader)合并。遇到标题变更或同名文章，按[修订核对样例](https://github.com/onefeedapi/creator-desk/tree/main/wechat-reissue)保留不同原文链接。
+
+
 做每周阅读清单时传公众号编号，避免传入单篇文章的链接。样例的两条记录共用编号 01，输出只保留一条。发布时间缺失时应留空。
 
 ## [公众号历史文章转 RSS](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)
