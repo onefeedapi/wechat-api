@@ -117,3 +117,15 @@ Each live run creates a new request. Successful empty pages may use credits. Fai
 同一篇文章可能在翻页时再次出现。先按文章 ID 查重，缺失时再用原文链接，避免误删标题相同的不同文章。
 
 Use the source link as a fallback identity when article IDs are missing.
+
+## [公众号文章归档](https://onefeedapi.com/zh/guides/wechat-official-account-articles/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=wechat-article-archive) · [WeChat article archive](https://onefeedapi.com/guides/wechat-official-account-articles/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=wechat-article-archive)
+
+示例 · 清单有三条链接 A、B、A，只有 A 有正文。按链接去重应保留两行，B 标记缺正文，不能把两次 A 算成两篇。
+
+Example · For links A, B, A with text only for A, keep two index rows. Flag B for recovery and export one complete article.
+
+[查看技能 · Review skill](https://github.com/onefeedapi/skills/tree/main/wechat-article-archive/SKILL.md)
+
+`npx skills add onefeedapi/skills --skill wechat-article-archive`
+
+[在 Apify 预览费用 · Preview costs on Apify](https://apify.com/onefeedapi/wechat-official-account-articles)
