@@ -13,6 +13,35 @@ Build a reading list from one public account. 按文章 ID 去重，缺失 ID �
 
 [中文接口说明](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api) · [API reference](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api)
 
+<!-- task-install -->
+
+## 公众号分享率的分母 · Compare WeChat sharing rates
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-article-engagement)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-engagement
+```
+
+仅用样本。文章 A 有 2000 阅读、30 分享，B 有 800 阅读、16 分享。按每千次阅读的分享数排序，再说明缺少采样时间的影响。
+
+Use saved figures only. A has 30 shares on 2,000 reads and B has 16 on 800. B leads 20 to 15 per thousand. Check snapshot times before interpreting the gap.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[公众号精选留言追问整理 · wechat-editorial-questions](https://github.com/onefeedapi/skills/tree/main/wechat-editorial-questions)
+
+`npx skills add onefeedapi/skills --skill wechat-editorial-questions`
+
+[公众号精选留言勘误 · wechat-reader-corrections](https://github.com/onefeedapi/skills/tree/main/wechat-reader-corrections)
+
+`npx skills add onefeedapi/skills --skill wechat-reader-corrections`
+
+</details>
+
+<!-- /task-install -->
+
 ## [公众号历史文章转 RSS](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)
 
 填公众号原始 ID。用文章链接作为 RSS 的 guid，重名文章保留。每次生成的是本地快照，换一个运行名才会取新数据，示例不会自动发布或定时请求。 示例两页 4 条输入去重后输出 3 条。

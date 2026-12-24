@@ -7,6 +7,33 @@ Merge dated exports with the [RSS tool](https://github.com/onefeedapi/wechat-fee
 
 Start with a publisher ID for a weekly reading list. The two records in the example share article ID 01, so the output has one entry. Leave its publication date unknown when the source omits it.
 
+<!-- task-install -->
+
+## Compare WeChat sharing rates
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-article-engagement)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-engagement
+```
+
+Use saved figures only. A has 30 shares on 2,000 reads and B has 16 on 800. B leads 20 to 15 per thousand. Check snapshot times before interpreting the gap.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[wechat-editorial-questions](https://github.com/onefeedapi/skills/tree/main/wechat-editorial-questions)
+
+`npx skills add onefeedapi/skills --skill wechat-editorial-questions`
+
+[wechat-reader-corrections](https://github.com/onefeedapi/skills/tree/main/wechat-reader-corrections)
+
+`npx skills add onefeedapi/skills --skill wechat-reader-corrections`
+
+</details>
+
+<!-- /task-install -->
+
 ## [WeChat Official Account RSS](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)
 
 Use the original account ID. Each article URL becomes an RSS guid, so two articles with the same headline survive. This creates a local snapshot. Start a new run to refresh it. Nothing is hosted or scheduled. Four sample records across two pages produce three rows.

@@ -7,6 +7,33 @@
 
 做每周阅读清单时传公众号编号，避免传入单篇文章的链接。样例的两条记录共用编号 01，输出只保留一条。发布时间缺失时应留空。
 
+<!-- task-install -->
+
+## 公众号分享率的分母
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/wechat-article-engagement)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-engagement
+```
+
+仅用样本。文章 A 有 2000 阅读、30 分享，B 有 800 阅读、16 分享。按每千次阅读的分享数排序，再说明缺少采样时间的影响。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[公众号精选留言追问整理](https://github.com/onefeedapi/skills/tree/main/wechat-editorial-questions)
+
+`npx skills add onefeedapi/skills --skill wechat-editorial-questions`
+
+[公众号精选留言勘误](https://github.com/onefeedapi/skills/tree/main/wechat-reader-corrections)
+
+`npx skills add onefeedapi/skills --skill wechat-reader-corrections`
+
+</details>
+
+<!-- /task-install -->
+
 ## [公众号历史文章转 RSS](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-api&utm_content=rss)
 
 填公众号原始 ID。用文章链接作为 RSS 的 guid，重名文章保留。每次生成的是本地快照，换一个运行名才会取新数据，示例不会自动发布或定时请求。 示例两页 4 条输入去重后输出 3 条。
