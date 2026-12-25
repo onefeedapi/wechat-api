@@ -2,6 +2,20 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+## Turn a WeChat Official Account response into a reading list
+
+From the repository root, run this offline check with Python 3. No key or network access is needed.
+
+```sh
+python3 report.py --input sample.json
+```
+
+Two rows share ID 01. The first contains the article URL and the second repeats the ID. The report keeps one article. For a weekly digest, retain the source account ID with each file so separate publishers stay distinct.
+
+For a spreadsheet, open [sample.json](sample.json) in the [Chrome exporter](https://github.com/onefeedapi/social-data-exporter) and save CSV. The extension exports the original fields after ID deduplication. Python computes the report above.
+
+[API parameters and pricing](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/) · Apify listings (availability varies) · [Official Account articles](https://apify.com/onefeedapi/wechat-official-account-articles)
+
 Merge dated exports with the [RSS tool](https://github.com/onefeedapi/wechat-feed-reader). When titles change, use this [revision check](https://github.com/onefeedapi/creator-desk/tree/main/wechat-reissue) to keep distinct URLs.
 
 

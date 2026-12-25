@@ -2,6 +2,8 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
+[Export sample.json to CSV in Chrome · 离线导出表格](https://github.com/onefeedapi/social-data-exporter)
+
 把不同日期导出的清单交给 [RSS 工具](https://github.com/onefeedapi/wechat-feed-reader)合并。遇到标题变更或同名文章，按[修订核对样例](https://github.com/onefeedapi/creator-desk/tree/main/wechat-reissue)保留不同原文链接。
 
 Merge dated exports with the [RSS tool](https://github.com/onefeedapi/wechat-feed-reader). When titles change, use this [revision check](https://github.com/onefeedapi/creator-desk/tree/main/wechat-reissue) to keep distinct URLs.
